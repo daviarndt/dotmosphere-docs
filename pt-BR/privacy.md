@@ -7,7 +7,7 @@ permalink: /pt-BR/privacy/
 
 [English](../../privacy/)
 
-Última atualização: 24 de dezembro de 2026
+Última atualização: 26 de dezembro de 2026
 
 O Dotmosphere é um app de clima para iPhone. Esta política explica o que o app usa, para onde isso vai e o que ele nunca faz.
 
@@ -34,17 +34,18 @@ Quando você busca uma cidade, o texto digitado é enviado ao Apple Maps para en
 
 Nos seus aparelhos, compartilhado apenas entre o app e os widgets:
 
-- seus ajustes, como o estilo do céu e as unidades
+- seus ajustes, como o visual e as unidades
 - suas cidades salvas
 - a última previsão de cada lugar, com as coordenadas aproximadas usadas, para que o app e os widgets a mostrem sem conexão
+- o diário do céu: para cada dia, o tempo, a mínima, a máxima e o nome do lugar
 
-Na sua própria conta do iCloud, se o iCloud estiver ativado: suas cidades salvas e unidades, para que sejam as mesmas nos seus aparelhos. O desenvolvedor não tem acesso a elas. Você pode desativar isso em Ajustes → seu nome → iCloud → Dotmosphere.
+Na sua própria conta do iCloud, se o iCloud estiver ativado: suas cidades salvas, unidades e o diário do céu, para que sejam os mesmos nos seus aparelhos. O desenvolvedor não tem acesso a eles. Você pode desativar isso em Ajustes → seu nome → iCloud → Dotmosphere.
 
 Apagar o app remove o que está no aparelho.
 
 ## Compartilhamento
 
-Quando você compartilha um céu, o Dotmosphere cria uma imagem no aparelho e a entrega à folha de compartilhamento do sistema. A imagem mostra o nome do lugar. Nada é enviado a menos que você escolha um destino.
+Quando você compartilha um céu ou um ano do diário, o Dotmosphere cria uma imagem no aparelho e a entrega à folha de compartilhamento do sistema. A imagem de um céu mostra o nome do lugar; a de um ano, não. Nada é enviado a menos que você escolha um destino.
 
 ## Diagnósticos
 

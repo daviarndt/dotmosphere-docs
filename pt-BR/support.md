@@ -15,16 +15,25 @@ O Dotmosphere desenha o tempo em pontos: o céu de agora, as próximas horas e d
 O Dotmosphere precisa da sua localização aproximada. Abra Ajustes → Privacidade e Segurança → Serviços de Localização → Dotmosphere e escolha Durante o Uso do App. Você também pode usar o app sem localização: toque em Escolher uma cidade.
 
 **Como vejo outra hora?**
-Arraste pelo gráfico das horas ou pela paisagem, no estilo Horizonte. Toque no horário, no topo, para voltar para agora.
+Arraste pela colina ou pelas horas embaixo dela. Toque no horário, ao lado do nome do lugar, para voltar para agora.
 
 **Como adiciono, removo ou reordeno cidades?**
-Toque no nome do lugar, no topo, e faça a busca. Na lista, deslize uma cidade para a esquerda para removê-la, ou toque e segure para movê-la. Deslize para o lado na tela principal para trocar de cidade.
+Toque no nome do lugar e faça a busca. Na lista, deslize uma cidade para a esquerda para removê-la, ou toque e segure para movê-la. Deslize para o lado na tela principal para trocar de cidade.
 
 **Como mudo o visual?**
-Toque na engrenagem. Abrigo, Horizonte e Dez céus mostram a mesma previsão de jeitos diferentes.
+Toque na engrenagem e escolha LED, Papel, Ônibus ou Âmbar. Os widgets da Tela de Início acompanham. O LED tem versão clara e escura.
 
-**O que significam os pontos embaixo do gráfico das horas?**
+**O que significam os pontos embaixo da colina?**
 Os pontos azuis ou brancos mostram a chance de chuva ou neve: um, dois ou três. A linha laranja mostra as horas com luz do dia.
+
+**O que é o diário do céu?**
+Um ponto por dia, na cor do céu daquele dia. O app adiciona um dia quando você o abre ou quando um widget é atualizado, para o lugar onde você está ou para a sua primeira cidade, se a localização estiver desativada. Dias sem o app ficam vazios. Toque no diário para ler um dia.
+
+**Quando aparecem os momentos raros?**
+Possível arco-íris: quando chovia uma hora antes, o céu abre e o sol está baixo. Lua cheia e chuva de meteoros: nas noites delas, com céu limpo. Primeira neve: quando neva pela primeira vez naquele inverno no seu diário. Um momento é uma possibilidade, não uma promessa.
+
+**Como a lua é calculada?**
+No seu iPhone, sem conexão, a partir da data e do lugar. O nascer e o pôr da lua podem variar alguns minutos.
 
 **O que a seta do vento mostra?**
 Ela aponta para onde o vento está soprando.
